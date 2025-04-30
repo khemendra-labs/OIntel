@@ -120,4 +120,4 @@ python OIntel.py --target example.com --domain --crawl --network --report html
 ```
 
 ## Disclaimer
-IMPORTANT: This tool is still in development. Some features like social media analysis, email investigation, and phone number analysis are still in progress and may not function as expected. Use at your own risk and only on systems you have permission to analyze.
+**IMPORTANT**: This tool is still in development. Some features like social media analysis, email investigation, and phone number analysis are still in progress and may not function as expected. Use at your own risk and only on systems you have permission to analyze.
