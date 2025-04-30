@@ -1,4 +1,4 @@
-# OIntel Tool Usage Guide
+# OIntel : Advanced Open Source Intelligence Tool
 
 ## Overview
 
